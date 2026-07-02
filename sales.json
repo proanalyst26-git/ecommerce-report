@@ -1,0 +1,12 @@
+[
+  {"id":1,"date":"2026-07-01","product":"Nike Shoes","category":"Footwear","amount":2999,"quantity":2},
+  {"id":2,"date":"2026-07-01","product":"Samsung TV","category":"Electronics","amount":45000,"quantity":1},
+  {"id":3,"date":"2026-07-01","product":"Levi Jeans","category":"Clothing","amount":1999,"quantity":3},
+  {"id":4,"date":"2026-07-01","product":"iPhone Case","category":"Electronics","amount":499,"quantity":5},
+  {"id":5,"date":"2026-06-30","product":"Adidas Cap","category":"Clothing","amount":799,"quantity":2},
+  {"id":6,"date":"2026-06-30","product":"Sony Headphones","category":"Electronics","amount":8999,"quantity":1},
+  {"id":7,"date":"2026-06-29","product":"Running Shoes","category":"Footwear","amount":3499,"quantity":1},
+  {"id":8,"date":"2026-06-29","product":"Cotton T-Shirt","category":"Clothing","amount":599,"quantity":4},
+  {"id":9,"date":"2026-06-28","product":"Laptop Stand","category":"Electronics","amount":1299,"quantity":2},
+  {"id":10,"date":"2026-06-28","product":"Sports Socks","category":"Footwear","amount":299,"quantity":6}
+]
